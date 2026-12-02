@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: the active project's full About introduction is shown in the left metadata area, the Recognition row is removed, and the right-side project list shows Design Highlights instead of the long introduction. Source revision: 509b93b5bb221f6cc266b201ddf878691a8283aa.
+Latest preview change: Young Reading's About copy now matches the revised Chinese text in the Work information sheet, with a matching English version. On desktop, the About paragraph aligns to the Role value column; labels stay aligned on the left. Source revision: 0a6a2138a6e82b4adf7dcfee9b2cf9587662c384.
 
 ## Live development
 
