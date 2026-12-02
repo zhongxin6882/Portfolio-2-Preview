@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Young Reading's About copy now matches the revised Chinese text in the Work information sheet, with a matching English version. On desktop, the About paragraph aligns to the Role value column; labels stay aligned on the left. Source revision: 0a6a2138a6e82b4adf7dcfee9b2cf9587662c384.
+Latest preview change: aligned the About label and paragraph at the same top edge, expanded the paragraph width to 300px to fit the annotated red area, and increased the right-side project divider width by 8px (18px to 26px). Source revision: 64d534130a7b20e13cc06aa0958d1b48818c47b5.
 
 ## Live development
 
