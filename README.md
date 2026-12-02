@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Work layout, project names, blur and text masking for review. Source branch: preview/work-blur. Source commit: acb9b3e6445b83f0cd9fb8c23a433847b58c0df2.
+Latest preview change: Refined Work project spacing, palette position and navigation labels. Source commit: 20d2115672d561f7c54a304ca784e22f01f75009.
 
 ## Live development
 
