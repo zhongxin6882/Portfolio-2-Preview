@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: the Work metadata block (including its labels) and large Selected Work number now blur together in place and resolve to sharp over 0.42s. The transition uses an 8px blur with no vertical drift or opacity fade; the right-hand project index stays sharp and only changes its active state. The duplicated white counter digits over the paper-card silhouettes follow the same blur. Source branch: preview/work-blur.
+Latest preview change: Work left-side About body copy is now 14px (with 1.45 line-height); right-side project summaries are 12px across desktop widths, including the medium desktop breakpoint. Mobile typography remains unchanged. Source branch: preview/work-blur.
 
 ## Live development
 
