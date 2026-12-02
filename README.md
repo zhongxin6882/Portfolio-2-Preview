@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Work index divider spacing is now 16px above and below; the left About label is 14px. The right-side “’25 showreel” link is renamed “PLAYGROUND ↗” and still navigates to playground.html. NEON HOUND swatches now reflect its cover artwork: graphite, orange and cyan. On mobile project details, the info block top padding is reduced from 90px to 48px to bring About and the Project Type/Year fields closer to the top. Source branch: preview/work-blur.
+Latest preview change: Restored the original mobile project-detail information block top spacing to 90px. No other layout, typography, field spacing or navigation changes. Source branch: preview/work-blur.
 
 ## Live development
 
