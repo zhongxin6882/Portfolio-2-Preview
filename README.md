@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: aligned the About label and paragraph at the same top edge, expanded the paragraph width to 300px to fit the annotated red area, and increased the right-side project divider width by 8px (18px to 26px). Source revision: 64d534130a7b20e13cc06aa0958d1b48818c47b5.
+Latest preview change: left-side Role, Launch and About text now starts and finishes its blur transition in exact sync with the Selected Work number; the right-side project list retains its subtle stagger. Blur strength and duration remain unchanged. Source revision: f782efd8f162591a3aaaa4a935e9d7119ea70738.
 
 ## Live development
 
