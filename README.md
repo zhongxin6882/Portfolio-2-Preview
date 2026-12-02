@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: left-side Work About body copy is 14px with 1.45 line-height; right-side project summaries are 12px at all desktop breakpoints. Mobile typography is unchanged. Source branch: preview/work-blur.
+Latest preview change: desktop Work paper-stack project images are enlarged by 10% from the previous scale; image proportions and centered placement are preserved. Mobile rendering is unchanged. Source branch: preview/work-blur.
 
 ## Live development
 
