@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Set Work About label to 12px. Source commit: 313dc1633dad4bf1167b7356a367f0875f8d75d3.
+Latest preview change: Adjust Work list spacing, palette alignment and top card position. Source commit: b4288d6d1fc012223d2b56607e7e42f9b2c41d86.
 
 ## Live development
 
