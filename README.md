@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Work homepage language switch is temporarily hidden. The page now uses its own language preference key and defaults to English, independent of any previously saved site-wide Chinese preference. Work About and detail About text remain 14px on desktop. Mobile responsive sizing is unchanged. Source branch: preview/work-blur.
+Latest preview change: Work homepage selected-work counter suffix is 14px, with the gap between the large number and /10 increased by 8px (from 8px to 16px). The entire desktop paper-card stack is shifted 32px left, including its hit regions and geometry. Mobile rendering is unchanged. Source branch: preview/work-blur.
 
 ## Live development
 
