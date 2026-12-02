@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: all ten Work project detail pages now use the approved bilingual project descriptions, design highlights, project types, year and role from the Portfolio-2 Work information sheet. Chinese and English remain separate and follow the site's language toggle. Source revision: fd41b5e31b6144df45973a88f10fed4ed6f3e522.
+Latest preview change: Work project switching now uses a lighter 4–5px text blur, smaller vertical movement and a shorter ~0.45s transition. Source revision: 19ca72fd20c75243b922fdf350520b354a4a8cad.
 
 ## Live development
 
