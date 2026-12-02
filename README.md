@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Desktop center paper deck and Audio Off shifted 200px left; mobile Work title/description caption list shifted 100px left without moving cover images. The uploaded BT Glyphius font is installed as a complete Latin subset and applied only to project titles in the desktop right index and mobile captions. Formal Portfolio-2 main and production Pages remain unchanged. Source branch: preview/work-blur.
+Latest preview change: Restored the PC Work detail information panel (About / Project Type / Year) to its original desktop vertical position using the earlier 34vh offset. The mobile detail top spacing remains 90px. Existing desktop/mobile title, font, cover image and stage positioning changes are preserved. Source branch: preview/work-blur.
 
 ## Live development
 
