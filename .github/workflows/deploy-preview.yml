@@ -1,0 +1,56 @@
+name: Build and deploy Portfolio-2 preview
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: preview-pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout Portfolio-2 preview source
+        uses: actions/checkout@v4
+        with:
+          repository: zhongxin6882/Portfolio-2
+          ref: preview/work-blur
+          path: source
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: source/package-lock.json
+
+      - name: Install dependencies
+        working-directory: source
+        run: npm ci
+
+      - name: Build for the independent Pages path
+        working-directory: source
+        run: npm run build -- --base=/Portfolio-2-Preview/
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload preview site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: source/dist
+
+      - name: Deploy preview site
+        id: deployment
+        uses: actions/deploy-pages@v4
