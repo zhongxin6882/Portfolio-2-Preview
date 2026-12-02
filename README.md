@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: left-side Role, Launch and About text now starts and finishes its blur transition in exact sync with the Selected Work number; the right-side project list retains its subtle stagger. Blur strength and duration remain unchanged. Source revision: f782efd8f162591a3aaaa4a935e9d7119ea70738.
+Latest preview change: the Work metadata block (including its labels) and large Selected Work number now blur together in place and resolve to sharp over 0.42s. The transition uses an 8px blur with no vertical drift or opacity fade; the right-hand project index stays sharp and only changes its active state. The duplicated white counter digits over the paper-card silhouettes follow the same blur. Source branch: preview/work-blur.
 
 ## Live development
 
