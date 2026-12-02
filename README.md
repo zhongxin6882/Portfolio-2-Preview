@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Refined Work project spacing, palette position and navigation labels. Source commit: 20d2115672d561f7c54a304ca784e22f01f75009.
+Latest preview change: Set Work About label to 12px. Source commit: 313dc1633dad4bf1167b7356a367f0875f8d75d3.
 
 ## Live development
 
