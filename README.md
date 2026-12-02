@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restored the desktop center header display and Audio Off by shifting both left 200px; shifted the mobile Work title/description caption list left 100px; restored desktop project artwork to its original position and unchanged dimensions. Source branch: preview/work-blur.
+Latest preview change: Synced all ten Work project names, bilingual overviews, design highlights, project types, dates and roles with the approved Google spreadsheet. Source branch: preview/work-blur. Source commit: ca57e68054fae5c622a9a293b74907031e2efd0a.
 
 ## Live development
 
