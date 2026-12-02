@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restored the PC Work detail information panel (About / Project Type / Year) to its original desktop vertical position using the earlier 34vh offset. The mobile detail top spacing remains 90px. Existing desktop/mobile title, font, cover image and stage positioning changes are preserved. Source branch: preview/work-blur.
+Latest preview change: Restored the desktop center header display and Audio Off by shifting both left 200px; shifted the mobile Work title/description caption list left 100px; restored desktop project artwork to its original position and unchanged dimensions. Source branch: preview/work-blur.
 
 ## Live development
 
