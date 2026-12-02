@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Synced all ten Work project names, bilingual overviews, design highlights, project types, dates and roles with the approved Google spreadsheet. Source branch: preview/work-blur. Source commit: ca57e68054fae5c622a9a293b74907031e2efd0a.
+Latest preview change: Work layout, project names, blur and text masking for review. Source branch: preview/work-blur. Source commit: acb9b3e6445b83f0cd9fb8c23a433847b58c0df2.
 
 ## Live development
 
