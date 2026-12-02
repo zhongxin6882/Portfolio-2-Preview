@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Work project switching now uses a lighter 4–5px text blur, smaller vertical movement and a shorter ~0.45s transition. Source revision: 19ca72fd20c75243b922fdf350520b354a4a8cad.
+Latest preview change: the active project's full About introduction is shown in the left metadata area, the Recognition row is removed, and the right-side project list shows Design Highlights instead of the long introduction. Source revision: 509b93b5bb221f6cc266b201ddf878691a8283aa.
 
 ## Live development
 
