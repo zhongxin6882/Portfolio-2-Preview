@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Desktop Work center stage and Audio Off header group shifted 200px left. Mobile Work project caption/title list shifted 100px left without moving cover images. User-supplied BT Glyphius WOFF2 is installed and applied to project titles in the desktop right-side index and mobile captions. Formal Portfolio-2 main branch and production Pages site remain unchanged. Source branch: preview/work-blur.
+Latest preview change: Desktop center paper deck and Audio Off shifted 200px left; mobile Work title/description caption list shifted 100px left without moving cover images. The uploaded BT Glyphius font is installed as a complete Latin subset and applied only to project titles in the desktop right index and mobile captions. Formal Portfolio-2 main and production Pages remain unchanged. Source branch: preview/work-blur.
 
 ## Live development
 
