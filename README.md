@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Center mobile captions and adjust palette. Source commit: 2892577703983a71aed9ad192633ec12efc8f306.
+Latest preview change: Align mobile caption 40px below cover. Source commit: f292c5128b0e8dd4e944114a66cb7eb4247a08ce.
 
 ## Live development
 
