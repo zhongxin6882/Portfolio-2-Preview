@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: desktop Work paper-stack project images are enlarged by 10% from the previous scale; image proportions and centered placement are preserved. Mobile rendering is unchanged. Source branch: preview/work-blur.
+Latest preview change: project detail information is restyled to the reference layout and now shows only About, Project Type and Year. Removed Design Highlights, Role, Recognition and the Theme selector from the detail information panel; kept project media, gallery navigation, close and next-project behavior. Desktop Menu and Audio Off labels are 12px; mobile header sizing is unchanged. Source branch: preview/work-blur.
 
 ## Live development
 
