@@ -16,6 +16,8 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
+Latest preview change: project number and active project summary now transition out of focus with motion blur, then enter from a soft blur and sharpen into place.
+
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
