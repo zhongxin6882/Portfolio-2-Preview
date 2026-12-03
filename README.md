@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restored the previous About biography. Other About page language and layout settings remain unchanged. Source branch: Portfolio-2 preview/work-blur.
+Latest preview change: Restore the four-paragraph About biography. Source commit: 254964db8e43a97c72fcbfae9d67d5d4e8ccfda7.
 
 ## Live development
 
