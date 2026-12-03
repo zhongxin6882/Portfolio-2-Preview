@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Center mobile Work captions and replace Etern Communications cover with 3:2 artwork. Source commit: 28eb17ef0efc10e64747160509ed6abb8f72e38e.
+Latest preview change: Restore the previous four About career background images, retain the updated career text, and replace Etern Communications cover with native 3:2 high-quality artwork without SVG edge extensions. Desktop layouts verified at 1440px and 1920px; phone layouts verified at 320/375/390/430px. Source commit: 6269a540d3dc5d6f6e98d458a79c074f1c98cb29.
 
 ## Live development
 
