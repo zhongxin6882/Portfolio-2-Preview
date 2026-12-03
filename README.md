@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Add police intelligence case study with video and eight images. Source commit: 8bc62d139f75752761a54c082f6a3cd12b5b5acb.
+Latest preview change: Removed the Police Intelligence case study and its cover, eight gallery images, and demo video from the preview source. Source commit: 315ca4b822c882bd85ea86d0a3e57f3f5b92b1ed.
 
 ## Live development
 
