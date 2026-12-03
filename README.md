@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restore the four-paragraph About biography. Source commit: 254964db8e43a97c72fcbfae9d67d5d4e8ccfda7.
+Latest preview change: Group About skills into experience and industries. Source commit: 2e110aa2586e692de4b23caf58834b41c67fc8a8.
 
 ## Live development
 
