@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Removed the Police Intelligence case study and its cover, eight gallery images, and demo video from the preview source. Source commit: 315ca4b822c882bd85ea86d0a3e57f3f5b92b1ed.
+Latest preview change: Updated the About page role to AI Product Manager · UX Designer · Video Editor and removed the full work-experience section; retained the introduction, skills, and email contact. Source branch: preview/work-blur, commit: 3904de8191d3a08d71dfc1760db1e6e8ae1fef46.
 
 ## Live development
 
