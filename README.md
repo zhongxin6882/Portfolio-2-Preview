@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Updated About page presentation: English title/name/role, Chinese biography, English Skills/Contact, hidden language switch, removed the Industries row, and kept the current font styling unchanged. Source branch: Portfolio-2 preview/work-blur.
+Latest preview change: Restored the previous About biography. Other About page language and layout settings remain unchanged. Source branch: Portfolio-2 preview/work-blur.
 
 ## Live development
 
