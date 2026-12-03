@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Group About skills into experience and industries. Source commit: 2e110aa2586e692de4b23caf58834b41c67fc8a8.
+Latest preview change: Add Etern Network Communications website project with spreadsheet-based bilingual project details, one cover image and 12 gallery images. Source commit: 557dd1ab6b23acbf7e091cf7c010c8756666dd16.
 
 ## Live development
 
