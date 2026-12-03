@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Updated the bilingual About biography covering AI product management, UX design and video editing. Source commit: 6750216fb44c964464a41fe018027a74dae6d2ee.
+Latest preview change: Updated About page presentation: English title/name/role, Chinese biography, English Skills/Contact, hidden language switch, removed the Industries row, and kept the current font styling unchanged. Source branch: Portfolio-2 preview/work-blur.
 
 ## Live development
 
