@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Replace circular experience controls with minimal horizontal arrow icons. Source commit: 4975f200babe7ad492094b7e66fa21dc5eb796be.
+Latest preview change: Publish synchronized portfolio and Etern Communications artwork. Source commit: efbb5db73fa947206269b7a9fecbe29d1dace791.
 
 ## Live development
 
