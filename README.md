@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Remove project metadata blur while retaining text masking. Source commit: f2f8c60d7ad00a71b4790dee73950efb6da89a03.
+Latest preview change: Add police intelligence case study with video and eight images. Source commit: 8bc62d139f75752761a54c082f6a3cd12b5b5acb.
 
 ## Live development
 
