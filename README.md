@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Updated the About page role to AI Product Manager · UX Designer · Video Editor and removed the full work-experience section; retained the introduction, skills, and email contact. Source branch: preview/work-blur, commit: 3904de8191d3a08d71dfc1760db1e6e8ae1fef46.
+Latest preview change: Updated the bilingual About biography covering AI product management, UX design and video editing. Source commit: 6750216fb44c964464a41fe018027a74dae6d2ee.
 
 ## Live development
 
