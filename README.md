@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Add Etern Network Communications website project with spreadsheet-based bilingual project details, one cover image and 12 gallery images. Source commit: 557dd1ab6b23acbf7e091cf7c010c8756666dd16.
+Latest preview change: Replace circular experience controls with minimal horizontal arrow icons. Source commit: 4975f200babe7ad492094b7e66fa21dc5eb796be.
 
 ## Live development
 
