@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Replaced the About experience photo backgrounds with a coordinated light editorial/halftone graphic system, updated the Chinese intro copy, and kept only a gently animated forward arrow. The four experience entries and their detail interactions remain. Source commit: 2821d96183bf40f23b1d270d9a56e8297a9566b3.
+Latest preview change: Replaced the four About experience card backgrounds with the supplied Yuewen, Qianxin, Megvii, and Yongding images. Source commit: a72db5518d85a663f8aa52b8f95a0d173ffea5e6.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
