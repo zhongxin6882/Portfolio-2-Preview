@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restore the previous four About career background images, retain the updated career text, and replace Etern Communications cover with native 3:2 high-quality artwork without SVG edge extensions. Desktop layouts verified at 1440px and 1920px; phone layouts verified at 320/375/390/430px. Source commit: 6269a540d3dc5d6f6e98d458a79c074f1c98cb29.
+Latest preview change: Restore the user-supplied Etern Communications cover without altering its product pixels; preserve its native 1672×941 aspect ratio across desktop, tablet and phone layouts, with a 40px phone caption gap. Source commit: 8f3e4e2aa7457776674c7561ade0effaea9ed846.
 
 ## Live development
 
