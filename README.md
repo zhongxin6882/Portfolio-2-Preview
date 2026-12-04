@@ -16,8 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restore the user-supplied Etern Communications cover without altering its product pixels; preserve its native 1672×941 aspect ratio across desktop, tablet and phone layouts, with a 40px phone caption gap. Source commit: 8f3e4e2aa7457776674c7561ade0effaea9ed846.
-
+Latest preview change: Condensed the four About work-history entries (Yuewen, Qianxin, Megvii, Yongding) into concise work-content and delivery summaries. Source commit: c3fde414c26567b08585c2e72bf4c17186b7d824.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
