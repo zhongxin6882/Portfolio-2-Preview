@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Apply shared navigation to the legacy case study. Source commit: c7cdc30ab91196c882852170a28924ebc02afc08.
+Latest preview change: Synchronized production release. Source commit: ea597097355d5b01ea96f0ef717f186908bc23d2.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
