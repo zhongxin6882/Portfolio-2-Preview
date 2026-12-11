@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Skater chapter transition. Source commit: 1e2b170ecbba001701e6a3c6d6a022bcce1c4afc.
+Latest preview change: About transition headline and spacing. Source commit: 947cac1b032f10e7c7f526f1f53159947b4cca2c.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
