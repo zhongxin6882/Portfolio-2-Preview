@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Mobile scroll stability, decoded intro and silent compatible MP4 playback. Source commit: f0f9a04937fe23052c82298041e962fb36fd8bc6.
+Latest preview change: Match Contact video, transition and poster backgrounds. Source commit: 376cae4701740081b8579f77b0fc43f189c371c4.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
