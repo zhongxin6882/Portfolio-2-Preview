@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Enlarge About idea cards and add title icons. Source commit: c4e560ac420dc8addc4202ed031f775758e07078.
+Latest preview change: About idea cards. Source commit: 3c075e2ab8a81646f065049696550b860f5cda10.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
