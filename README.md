@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Update Work History introduction with the supplied Chinese text and refine the diagonal arrow. Source commit: 015a49b05bc75f96ef3fb728af31b250212dcb09.
+Latest preview change: Update About creative section copy, unify PingFang typography, and adjust the third employer label. Source commit: a7009e37c88a2bb5a7744a66878493880db88fa2.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
