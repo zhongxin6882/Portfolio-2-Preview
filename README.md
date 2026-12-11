@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Move the About contact text and Back to Top down 40px and remove the footer navigation area. Source commit: 21897be66804166ec832892ed88cea2606f439cf.
+Latest preview change: About lifestyle photos, English titles and Chinese descriptions. Source commit: 7365a62fa8d82782120d7ece59f8eddec4f8021d.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
