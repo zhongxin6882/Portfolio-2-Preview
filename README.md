@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Reorder the About Bento photo wall, use a top-cropped skating photo, move the swimming photo to the lower-right tile, and move the night-globe group photo into the large center tile. Source commit: dfcf594fb68b6e11b4b49250268d8a55a98eac2d.
+Latest preview change: Shared navigation and route transitions, balanced About gallery and organized assets. Source commit: f0f4a70c7eabe388f5f2068eb458be744d29d379.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
