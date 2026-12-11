@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restore complete skater artwork and refine English headings. Source commit: 9ff9c5009bcbd8f467f0d5368540bc7d832b4ce1.
+Latest preview change: Refresh the embedded About animation after updating its artwork and titles. Source commit: 27a2c27b06d9d5fb177d842d868174a55ab0dd91.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
