@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Synchronized production release. Source commit: ea597097355d5b01ea96f0ef717f186908bc23d2.
+Latest preview change: About desktop layouts and Contact video playback. Source commit: 66aba7fbb3f716eda3542cef2e52971d17781a81.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
