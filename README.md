@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Feature personal portraits and refocus the barbecue photo in the About gallery. Source commit: d44ee2d86b2be9e246bf38749ab226a3930ad3ff.
+Latest preview change: Add a retouched high-resolution swimming portrait to the About gallery. Source commit: dd04b6689a7d1b45112a9de48d4ae0dedb8adf4b.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
