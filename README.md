@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Fix duplicate transition progress bars. Source commit: c9454e4e4a53e478e477aa22ea9e5f771e6408b0.
+Latest preview change: Shorten skater transition scroll by one third. Source commit: 35149bf843b335dc8748c9aeab3888ffb3b3b9fa.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
