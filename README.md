@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: About transition and contact layout. Source commit: ec96b0cec5e42b6985f7820b6499a70c18ed3ce0.
+Latest preview change: Fix duplicate transition progress bars. Source commit: c9454e4e4a53e478e477aa22ea9e5f771e6408b0.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
