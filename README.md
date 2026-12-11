@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Refresh the embedded About animation after updating its artwork and titles. Source commit: 27a2c27b06d9d5fb177d842d868174a55ab0dd91.
+Latest preview change: Skater chapter transition. Source commit: 1e2b170ecbba001701e6a3c6d6a022bcce1c4afc.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
