@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Resize and reposition About idea cards. Source commit: bdeb2895cfdc42265258fd66780c498cdfdcd09b.
+Latest preview change: Restore centered About idea card. Source commit: 15ecdf67e648258cc6f7ef8782097c2766a2c787.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
