@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: About lifestyle photos, English titles and Chinese descriptions. Source commit: 7365a62fa8d82782120d7ece59f8eddec4f8021d.
+Latest preview change: Curated and retouched eight photos for the About gallery. Source commit: 1a0d44972fe48b368e9f1d63eb74c9f1dea66b17.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
