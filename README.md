@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Refine About headline letter spacing. Source commit: f4d7b9fc26c2ce8515d64e0c9d0fea6973e31bae.
+Latest preview change: Slightly increase title letter spacing across all pages. Source commit: 0e2c0b02ffb7c9e419cd337bd299e83db4ee8d75.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
