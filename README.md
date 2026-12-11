@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Shorten skater transition scroll by one third. Source commit: 35149bf843b335dc8748c9aeab3888ffb3b3b9fa.
+Latest preview change: Paper rustle sound and matching navigation typography. Source commit: 9b82168a4133c5844ccaedb023de2fc29f3377ea.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
