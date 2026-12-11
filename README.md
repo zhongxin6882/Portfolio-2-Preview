@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Replaced the four About experience card backgrounds with the supplied Yuewen, Qianxin, Megvii, and Yongding images. Source commit: a72db5518d85a663f8aa52b8f95a0d173ffea5e6.
+Latest preview change: Replace the four About career backgrounds using the supplied Yuewen, Qianxin, Megvii and Yongding artwork, restore image visibility instead of decorative graphic fields, and preserve existing career content and interactions. Source commit: 350337b9abf3b334d26306e148b805b3fff59fd1.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
