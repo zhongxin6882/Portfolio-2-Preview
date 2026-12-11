@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Defer below-fold assets and serve lossless WebP. Source commit: 7f095275c7e895fe983c88578b64737733ea3c62.
+Latest preview change: Apply shared navigation to the legacy case study. Source commit: c7cdc30ab91196c882852170a28924ebc02afc08.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
