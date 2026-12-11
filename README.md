@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Supplied Summer piano music, paper rustle and menu typography. Source commit: 0e5a338e9d242561fe6968f816708de89c1db7a1.
+Latest preview change: Unified the Audio control on WORK, ABOUT, PLAYGROUND, and CONTACT to use the supplied Summer piano track. Source commit: de0b0ffd391f74e60b69b7be66632b28bc36fb2f.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
