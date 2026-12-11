@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restore centered About idea card. Source commit: 15ecdf67e648258cc6f7ef8782097c2766a2c787.
+Latest preview change: Move the About contact text and Back to Top down 40px and remove the footer navigation area. Source commit: 21897be66804166ec832892ed88cea2606f439cf.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
