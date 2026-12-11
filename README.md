@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restore the original Work History introduction, plain background, divider and previous/next arrows while retaining all four supplied career background images and current career text. Source commit: b0eca7456521f1b56ecddae98485beeb150ace96.
+Latest preview change: Restore the original Work History introduction with a plain background, monochrome diagonal arrow, divider and previous/next controls; retain all four supplied career backgrounds. Source commit: f64581b6464b81eb43ccc5c4c3940d3711cabf2f.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
