@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Curated and retouched eight photos for the About gallery. Source commit: 1a0d44972fe48b368e9f1d63eb74c9f1dea66b17.
+Latest preview change: Restore the About idea popup close motion while preserving its reduced 70% scale. Source commit: 5ee594e0137d109c3aa1a03ab724a7038a294967.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
