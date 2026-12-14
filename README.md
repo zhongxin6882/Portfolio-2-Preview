@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Integrate production Reading gallery and scroll cues with the latest About interactions. Source commit: de8fac02d9ec98d8ecece1406c6f30c0367dd87d.
+Latest preview change: Integrate production Reading gallery and scroll cues with the latest About interactions. Source commit: 321c7892fbd28cd0c2a7aa18a42061e957fbb602.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
