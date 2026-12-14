@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Update the About headline, bottom credit and scroll-triggered POP confetti. Source commit: c6157901bc16726e8c01ff2364d381bae786e7e4.
+Latest preview change: Align About typography and animate a word-width red brush stroke. Source commit: 45ba9a630bf4b9cc8cfe4afd363a3b213049df8e.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
