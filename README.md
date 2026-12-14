@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Match Contact video, transition and poster backgrounds. Source commit: 376cae4701740081b8579f77b0fc43f189c371c4.
+Latest preview change: Remove the portrait illustration and restore the original eight-tile About layout. Source commit: 9895f6911d240d44c56a7d02af0c305f0ce0f4b3.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
