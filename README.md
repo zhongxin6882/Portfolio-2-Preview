@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Assemble an interactive brush and drawing tablet inside the About orbit before the gallery cover. Source commit: c47ebf1f6dbb8a323c2f92c6bf75d2091c73458c.
+Latest preview change: Match the drawing tool particles and faint artwork to the skater, enlarge the composition by 10%, and straighten the brush tip. Source commit: ccb6b29d1486ed194eb717604b53cf96fe50fbfc.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
