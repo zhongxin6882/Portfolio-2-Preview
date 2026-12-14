@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Remove the portrait illustration and restore the original eight-tile About layout. Source commit: 9895f6911d240d44c56a7d02af0c305f0ce0f4b3.
+Latest preview change: Morph the About skater into a paintbrush beneath the incoming gallery and hide the Playground and Contact language controls. Source commit: 1f59ea5798a338aa81eef14fae8ea989c63ab698.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
