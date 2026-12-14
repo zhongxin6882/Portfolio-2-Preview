@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Align About typography and animate a word-width red brush stroke. Source commit: 45ba9a630bf4b9cc8cfe4afd363a3b213049df8e.
+Latest preview change: Restore MAKE IDEAS REAL in the skater stage and transition to IT MATTER for the drawing stage. Source commit: c62af35d562b2ea6584704b69d4b4a8dee22669d.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
