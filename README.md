@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Restore MAKE IDEAS REAL in the skater stage and transition to IT MATTER for the drawing stage. Source commit: c62af35d562b2ea6584704b69d4b4a8dee22669d.
+Latest preview change: Playground — 12 UI/UX articles, 132 local 1416 × 1200 WebP pages, five category tabs and vertical viewer. Source commit: f9b2f5b8bde1142be21ad7bab9a25db0e55b7263.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
