@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Playground — 12 UI/UX articles, 132 local 1416 × 1200 WebP pages, five category tabs and vertical viewer. Source commit: f9b2f5b8bde1142be21ad7bab9a25db0e55b7263.
+Latest preview change: Modern UI/UX Playground redesign — 12 covers, 120 editorial interiors, four animated GIF covers with static WebP fallbacks. Source commit: bfa9a56a097087005181b5163c7960f37f1d8e96.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
