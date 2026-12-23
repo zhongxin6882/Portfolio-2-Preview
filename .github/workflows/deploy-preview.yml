@@ -24,11 +24,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout Portfolio-2 preview source
+      - name: Checkout Portfolio-2 source
         uses: actions/checkout@v4
         with:
           repository: zhongxin6882/Portfolio-2
-          ref: preview/work-blur
+          ref: main
           path: source
 
       - name: Set up Node.js
