@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Modern UI/UX Playground redesign — 12 covers, 120 editorial interiors, four animated GIF covers with static WebP fallbacks. Source commit: bfa9a56a097087005181b5163c7960f37f1d8e96.
+Latest preview change: Playground — 172 cards (12 existing UI/UX series and 160 original AI studies), text-free covers, four GIFs, shared Work-style viewer. Source commit: c5d91dd294ea128795e3d8d1bcfc01d4f4dd73e1.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
