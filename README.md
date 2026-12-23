@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Playground — 98 curated and uploaded images (Illustration 35, Poster 32, Art 31); UI/UX works removed. Source commit: 2ed10cae687ec635f091ec9297c5db538f8eedb4.
+Latest preview change: Playground — 130 original-size artworks, Font gallery (32), responsive natural-ratio masonry and scroll-triggered reveal. Source commit: 11c33b21f731f88e0c183585f4457fb24520a0e7.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
