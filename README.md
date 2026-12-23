@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: reorganize shared and page modules, prune obsolete duplicate media; retain 150 original-size gallery artworks. Source commit: 7d996cadfeec98d9eb771abdff78596603c1d934.
+Latest preview change: repository organization, duplicate asset cleanup and viewport-based original-image loading (150 artworks preserved). Source commit: 611c80c2669d8fddc4ef7a7d010f6ddee9144d4f.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
