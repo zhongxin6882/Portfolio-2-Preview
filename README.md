@@ -16,7 +16,7 @@ After enabling Pages for this repository with **Settings → Pages → Build and
 
 The workflow can also be started manually after subsequent changes to `preview/work-blur`.
 
-Latest preview change: Playground — 130 original-size artworks, Font gallery (32), responsive natural-ratio masonry and scroll-triggered reveal. Source commit: 11c33b21f731f88e0c183585f4457fb24520a0e7.
+Latest preview change: Playground — 150 original-size artworks including Graphic (20), responsive natural-ratio masonry and scroll-triggered reveal. Source commit: 79b7c533c6bf9de90d4656da5ebd8cf71e43fe41.
 ## Live development
 
 Open the source repository and create a Codespace on `preview/work-blur`:
