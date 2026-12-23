@@ -4,7 +4,7 @@ Independent deployment of the CENTER DESIGN portfolio.
 
 [Preview](https://zhongxin6882.github.io/Portfolio-2-Preview/) · [Source](https://github.com/zhongxin6882/Portfolio-2)
 
-Source commit: `038467b76fe43ad941f39ad8d4cee42c1ff4c30b`
+Source commit: `92df1b5b66c1d02a5887d1f66b4a7ddf118fc0b7`
 
 Candidate branch: `main` · Stable production baseline: `cdac68413509bbe382b970c3213d855aa1daa92b`
 
