@@ -4,7 +4,7 @@ Independent deployment of the CENTER DESIGN portfolio.
 
 [Preview](https://zhongxin6882.github.io/Portfolio-2-Preview/) · [Source](https://github.com/zhongxin6882/X)
 
-Source commit: `0a04760fb1abe6ac2d2ecdd1ed97b7376fdba770`
+Source commit: `2d8bcdbcf7c5b166ec32a56c57979e6d674195e6`
 
 Candidate branch: `preview/uiux-video-20261224` · Stable production baseline: `2a3ca83cf4c2d353e5e7d8acddab70fb0d2c560d`
 
