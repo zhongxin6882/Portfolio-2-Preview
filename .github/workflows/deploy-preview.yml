@@ -37,10 +37,10 @@ jobs:
           [[ "$sha" =~ ^[0-9a-f]{40}$ ]] || { echo 'Invalid or missing source commit'; exit 1; }
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
 
-      - name: Checkout Portfolio-2 source
+      - name: Checkout X source
         uses: actions/checkout@v4
         with:
-          repository: zhongxin6882/Portfolio-2
+          repository: zhongxin6882/X
           ref: ${{ steps.source.outputs.sha }}
           path: source
 
